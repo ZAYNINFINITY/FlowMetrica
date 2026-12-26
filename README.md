@@ -10,7 +10,7 @@ Download banner: [PNG, 1600×400](docs/assets/banner.png) · [SVG source](docs/a
 story into a linear system, show the row reduction behind the answer, and label exactly
 where that answer came from. Nothing is computed in the browser and no account is needed.
 
-[How it works](#how-it-works) · [Screenshots](#screenshots) · [Architecture](#architecture) · [Provenance](#result-provenance) · [Run locally](#run-locally) · [Deploy](#deploy) · [Desktop control panel](#desktop-control-panel) · [Pitch deck](docs/PRESENTATION.md) · [Roman Urdu pitch (PDF)](docs/FlowMetrica-Pitch-RomanUrdu.pdf)
+[How it works](#how-it-works) · [Screenshots](#screenshots) · [Architecture](#architecture) · [Provenance](#result-provenance) · [Run locally](#run-locally) · [Deploy](#deploy) · [Desktop control panel](#desktop-control-panel) · 
 
 ---
 
